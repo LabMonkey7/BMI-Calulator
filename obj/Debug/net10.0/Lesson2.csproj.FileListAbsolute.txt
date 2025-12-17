@@ -1,0 +1,14 @@
+/Users/jaidenfraser/Desktop/Tutoring/Lesson 1/Lesson2/bin/Debug/net10.0/Lesson2
+/Users/jaidenfraser/Desktop/Tutoring/Lesson 1/Lesson2/bin/Debug/net10.0/Lesson2.deps.json
+/Users/jaidenfraser/Desktop/Tutoring/Lesson 1/Lesson2/bin/Debug/net10.0/Lesson2.runtimeconfig.json
+/Users/jaidenfraser/Desktop/Tutoring/Lesson 1/Lesson2/bin/Debug/net10.0/Lesson2.dll
+/Users/jaidenfraser/Desktop/Tutoring/Lesson 1/Lesson2/bin/Debug/net10.0/Lesson2.pdb
+/Users/jaidenfraser/Desktop/Tutoring/Lesson 1/Lesson2/obj/Debug/net10.0/Lesson2.GeneratedMSBuildEditorConfig.editorconfig
+/Users/jaidenfraser/Desktop/Tutoring/Lesson 1/Lesson2/obj/Debug/net10.0/Lesson2.AssemblyInfoInputs.cache
+/Users/jaidenfraser/Desktop/Tutoring/Lesson 1/Lesson2/obj/Debug/net10.0/Lesson2.AssemblyInfo.cs
+/Users/jaidenfraser/Desktop/Tutoring/Lesson 1/Lesson2/obj/Debug/net10.0/Lesson2.csproj.CoreCompileInputs.cache
+/Users/jaidenfraser/Desktop/Tutoring/Lesson 1/Lesson2/obj/Debug/net10.0/Lesson2.dll
+/Users/jaidenfraser/Desktop/Tutoring/Lesson 1/Lesson2/obj/Debug/net10.0/refint/Lesson2.dll
+/Users/jaidenfraser/Desktop/Tutoring/Lesson 1/Lesson2/obj/Debug/net10.0/Lesson2.pdb
+/Users/jaidenfraser/Desktop/Tutoring/Lesson 1/Lesson2/obj/Debug/net10.0/Lesson2.genruntimeconfig.cache
+/Users/jaidenfraser/Desktop/Tutoring/Lesson 1/Lesson2/obj/Debug/net10.0/ref/Lesson2.dll
